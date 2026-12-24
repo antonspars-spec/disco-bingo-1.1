@@ -1,0 +1,12 @@
+{
+  "name": "disco-bingo-live",
+  "version": "1.0.0",
+  "description": "Kahoot-style live Disco Bingo — created by Anton",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
